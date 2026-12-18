@@ -1,4 +1,4 @@
-FROM ghcr.io/dockhippie/steamcmd:latest-amd64@sha256:4e279aa91985c79e5f64cf69cb4af1adcee48680b3dd11fc91878030d09b5801
+FROM ghcr.io/dockhippie/steamcmd:latest-amd64@sha256:04a525025de4e65ce8340f519286358e0756beda8530af97b0aba0ace3bcff69
 
 VOLUME ["/var/lib/game", "/var/log/steam"]
 EXPOSE 10999 27017 8767
